@@ -65,7 +65,7 @@ function App() {
               <a href="#projects" className="primary-button">
                 Ver proyectos
               </a>
-              <a href="mailto:pro.agar71@gmail.com" className="secondary-button">
+              <a href="mailto:emiliano.reyes.dev@gmail.com" className="secondary-button">
                 Contactarme
               </a>
             </div>
@@ -176,7 +176,7 @@ function App() {
         </div>
 
         <div className="contact-grid">
-          <a href="mailto:pro.agar71@gmail.com">pro.agar71@gmail.com</a>
+          <a href="mailto:emiliano.reyes.dev@gmail.com">emiliano.reyes.dev@gmail.com</a>
           <a href="tel:7811076308">7811076308</a>
           <a href="https://github.com/emiliano1234567890" target="_blank" rel="noreferrer">
             GitHub
