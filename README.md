@@ -2,17 +2,11 @@
 
 Portafolio web desarrollado con React para presentar mi perfil profesional, tecnologías utilizadas, proyectos desarrollados y datos de contacto.
 
-# Portafolio Web Personal
-
-Portafolio web desarrollado con React para presentar mi perfil profesional, tecnologías utilizadas, proyectos desarrollados y datos de contacto.
-
 ## Demo del proyecto
 
 Puedes ver el portafolio publicado en el siguiente enlace:
 
 https://portafolio-emiliano-five.vercel.app/
-
-## Descripción del proyecto
 
 ## Descripción del proyecto
 
