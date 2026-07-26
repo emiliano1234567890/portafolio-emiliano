@@ -43,4 +43,4 @@ El objetivo del portafolio es mostrar mi perfil como estudiante de Ingeniería e
 
 Ángel Emiliano Reyes Rodríguez  
 Estudiante de Ingeniería en Sistemas Computacionales  
-Instituto Tecnológico de Igualaa
+Instituto Tecnológico de Iguala
